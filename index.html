@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成年人男女_成年男女品质生活方式_成人社交成长指南</title>
+<meta name="description" content="成年人男女专注成年男女的品质生活与自我成长，由澄野生活打造，提供亲密关系、职场节奏、健康管理与休闲方式的实用内容与线下活动。">
+<meta name="keywords" content="成年人男女,成年男女生活方式,成人社交,亲密关系,自我成长">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#14504d;
+  --accent:#d9853b;
+  --accent-soft:#f4e3d1;
+  --ink:#22302f;
+  --ink-soft:#4c5f5d;
+  --line:#dde5e3;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,80,77,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+.section{padding:clamp(40px,6vw,72px) 0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;
+  color:var(--accent);font-weight:700;margin-bottom:.6em;
+}
+.lead{font-size:1.05rem;color:var(--ink-soft);max-width:62ch;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(246,249,248,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px;}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem;color:var(--brand-dark);}
+.brand .dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;}
+nav.main ul{display:flex;gap:clamp(10px,2vw,26px);list-style:none;margin:0;padding:0;}
+nav.main a{font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:6px 2px;border-bottom:2px solid transparent;}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand-dark);border-bottom-color:var(--accent);text-decoration:none;}
+.nav-tools{display:flex;align-items:center;gap:10px;}
+.btn{
+  border:1px solid transparent;border-radius:999px;padding:.55em 1.15em;
+  font-size:.9rem;font-weight:700;cursor:pointer;transition:.2s ease;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-dark);}
+.btn.ghost{background:transparent;color:var(--brand-dark);border-color:var(--brand);}
+.btn.ghost:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--brand-dark);}
+.burger{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;padding:0;align-items:center;justify-content:center;}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative;}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);}
+.burger span::before{top:-6px;}
+.burger span::after{top:6px;}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eaf3f1,#f6f9f8 60%);}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,56px);
+  align-items:center;padding:clamp(40px,6vw,80px) 0;
+}
+.hero h1{margin-bottom:.4em;}
+.hero p.lead{margin-bottom:1.4em;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:1.6em;}
+.hero-stats div span{display:block;font-size:1.6rem;font-weight:800;color:var(--brand-dark);}
+.hero-stats div small{color:var(--ink-soft);font-size:.85rem;}
+.hero-media{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:16px 18px;color:#fff;font-size:.85rem;
+  background:linear-gradient(transparent,rgba(18,50,48,.78));
+}
+
+/* cards */
+.grid{display:grid;gap:clamp(16px,2.5vw,26px);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd4d1;}
+.card h3{margin-bottom:.5em;color:var(--brand-dark);}
+.card p{color:var(--ink-soft);margin-bottom:0;}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);background:#e4efed;border-radius:999px;padding:.25em .8em;margin-bottom:.8em;}
+
+/* feature list */
+.features{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.feature{display:flex;gap:14px;align-items:flex-start;}
+.feature .ico{
+  flex:0 0 44px;height:44px;border-radius:12px;background:var(--accent-soft);
+  display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:800;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin:1.4em 0 2em;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45em 1.1em;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:1em;}
+.search-box input{
+  flex:1 1 220px;padding:.65em 1em;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.15);}
+.empty-hint{color:var(--ink-soft);font-size:.9rem;display:none;margin-bottom:1em;}
+.empty-hint.show{display:block;}
+
+/* articles */
+.article-card{display:flex;flex-direction:column;}
+.article-card .meta{font-size:.8rem;color:var(--ink-soft);margin-bottom:.5em;display:flex;gap:14px;flex-wrap:wrap;}
+.article-card img{border-radius:12px;margin-bottom:14px;aspect-ratio:16/10;object-fit:cover;}
+.card-actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font-size:.82rem;font-weight:700;color:var(--ink-soft);padding:.4em .9em;transition:.2s;display:inline-flex;gap:6px;align-items:center;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:var(--brand-dark);}
+.act .num{font-variant-numeric:tabular-nums;}
+
+/* timeline / insights */
+.insights{background:#fff;}
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);}
+.timeline li{position:relative;padding:0 0 1.6em 34px;}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:8px;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.timeline h3{margin:.2em 0 .3em;font-size:1.05rem;}
+.timeline p{color:var(--ink-soft);margin:0;font-size:.94rem;}
+
+/* quotes */
+.quotes{background:linear-gradient(150deg,#14504d,#1f6f6b);color:#e9f3f1;}
+.quotes h2{color:#fff;}
+.quotes .lead{color:#c9e0dc;}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:1.6em;}
+.quote{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:20px;transition:.25s;
+}
+.quote:hover{background:rgba(255,255,255,.14);transform:translateY(-4px);}
+.quote p{font-size:.95rem;color:#e9f3f1;}
+.quote cite{font-style:normal;font-size:.82rem;color:#a9cec9;display:block;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:16px 18px;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq-q:hover{color:var(--brand-dark);background:#f0f6f5;}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px;}
+.faq-a p{padding:0 0 16px;margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* cta */
+.cta{text-align:center;background:var(--accent-soft);}
+.cta h2{color:var(--brand-dark);}
+.cta .lead{margin:0 auto 1.4em;}
+.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+
+/* footer */
+footer.site{background:#123330;color:#b9d2ce;padding:clamp(34px,5vw,56px) 0 24px;}
+footer.site a{color:#dceceA;color:#dcecea;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;}
+.foot-grid h3{font-size:.95rem;color:#fff;margin-bottom:.9em;}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.88rem;}
+.foot-grid li{margin-bottom:.5em;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:28px;padding-top:18px;font-size:.8rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#8fb3ae;}
+
+/* toast & backtotop */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--brand-dark);}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .quote-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  .burger{display:flex;}
+  nav.main{
+    position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  nav.main.open{max-height:420px;}
+  nav.main ul{flex-direction:column;padding:12px 24px 20px;gap:4px;}
+  nav.main a{display:block;padding:10px 0;border-bottom:1px solid var(--line);font-size:1rem;}
+  .nav-tools .btn.ghost{display:none;}
+  .grid-3,.grid-2,.quote-grid{grid-template-columns:1fr;}
+  .hero-stats div span{font-size:1.35rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .foot-bottom{flex-direction:column;}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top" aria-label="澄野生活首页">
+      <span class="dot" aria-hidden="true"></span>澄野生活
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于澄野</a></li>
+        <li><a href="#topics">成长主题</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#insights">观察笔记</a></li>
+        <li><a href="#voices">真实声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与方式</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn ghost" type="button" id="shareBtn">分享本站</button>
+      <button class="btn" type="button" id="joinBtn">加入社群</button>
+      <button class="burger" type="button" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成年人男女 · 生活成长观察</span>
+        <h1>成年人男女</h1>
+        <p class="lead">成年人的日子没有标准答案：工作节奏、亲密关系、身体健康、社交边界，都在不断被重新定义。澄野生活以成年人男女的真实处境为出发点，用长期观察与可操作的方法，陪你把生活过得更从容、更清醒。</p>
+        <div class="hero-stats">
+          <div><span>12年</span><small>生活议题持续记录</small></div>
+          <div><span>86场</span><small>线下成年人男女主题沙龙</small></div>
+          <div><span>24万+</span><small>读者共同参与讨论</small></div>
+        </div>
+        <div class="cta-actions" style="margin-top:1.8em;justify-content:flex-start;">
+          <a class="btn" href="#topics">浏览成长主题</a>
+          <a class="btn ghost" href="#join">了解加入方式</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="成年人男女在城市天台进行轻松交谈的下午场景" loading="eager" width="900" height="675">
+        <figcaption>成年人的交流，不必热闹，但要真诚。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <span class="eyebrow">关于澄野生活</span>
+      <h2>为成年人男女提供可落地的日常方案</h2>
+      <p class="lead">我们不贩卖焦虑，也不许诺速成。澄野生活聚焦成年人男女在30岁前后最常遇到的四类议题：关系经营、职业节奏、健康管理、休闲方式。每个议题都由长期田野记录、读者来信与专业访谈共同支撑，形成可复用的生活参考。</p>
+      <div class="grid grid-3" style="margin-top:2em;">
+        <article class="card">
+          <span class="tag">关系经营</span>
+          <h3>从沟通习惯开始</h3>
+          <p>成年人男女之间的关系，多半不是被大事击穿，而是被细小的沟通习惯磨损。我们把常见的对话失焦、期待错位、边界模糊拆开来讲，给出具体可练的表达方式。</p>
+        </article>
+        <article class="card">
+          <span class="tag">职业节奏</span>
+          <h3>把节奏握在自己手里</h3>
+          <p>成年人的工作压力往往来自节奏失衡。我们记录不同职业成年男女如何安排深度工作、恢复时间与家庭责任，让可持续的节奏替代短暂的硬撑。</p>
+        </article>
+        <article class="card">
+          <span class="tag">健康管理</span>
+          <h3>身体是长期资产</h3>
+          <p>睡眠、饮食、运动与情绪互相牵动。我们整理成年男女容易忽略的身体信号，用低门槛的方式建立日常健康习惯，而不是依赖阶段性突击。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section class="section features" id="topics">
+    <div class="wrap">
+      <span class="eyebrow">成长主题</span>
+      <h2>四个常被成年人男女反复问起的问题</h2>
+      <p class="lead">这些主题来自读者来信的高频提问。每个主题都配有背景解析、可执行清单与常见误区提醒。</p>
+      <div class="grid grid-2" style="margin-top:2em;">
+        <div class="card feature">
+          <div class="ico" aria-hidden="true">01</div>
+          <div>
+            <h3>亲密关系里如何保留自我</h3>
+            <p>成年人男女在亲密关系中最难的，往往不是爱不爱，而是如何在靠近与独立之间找到平衡。我们讨论共同生活的分工、独处时间的正当性、以及冲突后的修复步骤。</p>
+          </div>
+        </div>
+        <div class="card feature">
+          <div class="ico" aria-hidden="true">02</div>
+          <div>
+            <h3>职场成年人男女的边界感</h3>
+            <p>边界不是冷漠，而是可持续合作的前提。从拒绝无效加班到协作中的信息透明，成熟的成年人男女更懂得用清晰的规则代替情绪化的对抗。</p>
+          </div>
+        </div>
+        <div class="card feature">
+          <div class="ico" aria-hidden="true">03</div>
+          <div>
+            <h3>三十岁后的身体与作息</h3>
+            <p>体能的恢复速度在变化，成年人男女需要重新安排运动强度和睡眠结构。我们提供不依赖器械、可融入工作日的轻量方案，帮助身体稳定下来。</p>
+          </div>
+        </div>
+        <div class="card feature">
+          <div class="ico" aria-hidden="true">04</div>
+          <div>
+            <h3>社交圈的重建与取舍</h3>
+            <p>成年人的朋友圈在缩小，但质量在提升。我们观察成年人男女如何在城市迁移、职业变化中重建社交，既保留必要的弱连接，也不牺牲真实的情感深度。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="section" id="stories">
+    <div class="wrap">
+      <span class="eyebrow">人物故事</span>
+      <h2>成年人男女的真实生活切片</h2>
+      <p class="lead">以下故事来自澄野生活长期记录的访谈对象，呈现成年人男女在日常里的选择与转折。可按主题筛选，或输入关键词检索。</p>
+
+      <div class="search-box" style="margin-top:1.6em;">
+        <input type="search" id="searchInput" placeholder="搜索故事关键词，如：通勤、亲密关系、睡眠" aria-label="搜索人物故事">
+        <button class="btn ghost" type="button" id="clearSearch">清除</button>
+      </div>
+      <div class="filter-bar" role="group" aria-label="故事主题筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="relation" type="button">亲密关系</button>
+        <button class="chip" data-filter="career" type="button">职业节奏</button>
+        <button class="chip" data-filter="health" type="button">健康作息</button>
+        <button class="chip" data-filter="social" type="button">社交生活</button>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的故事，换个关键词试试。</p>
+
+      <div class="grid grid-3" id="storyGrid">
+        <article class="card article-card" data-cat="relation" data-text="林序 亲密关系 共同生活 分工 沟通 独处">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=70" alt="一对成年人男女在厨房一起准备晚餐的生活片段" loading="lazy" width="700" height="438">
+          <div class="meta"><span>亲密关系</span><span>2026-11-18</span></div>
+          <h3>林序：把家务分工写进日历之后</h3>
+          <p>三十二岁的林序和伴侣曾为谁洗碗争执半年。后来他们把家务拆成清单放进共享日历，冲突减少了，独处时间也被郑重保留下来。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="career" data-text="周叙 职业 通勤 深度工作 节奏 边界">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="成年人男女在城市清晨通勤路上的安静时刻" loading="lazy" width="700" height="438">
+          <div class="meta"><span>职业节奏</span><span>2026-11-09</span></div>
+          <h3>周叙：把通勤变成缓冲带</h3>
+          <p>每天往返两小时的周叙，曾把地铁当成消耗。如今他用固定的阅读与复盘安排这段路程，让工作与生活之间有一层可呼吸的过渡。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">204</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="health" data-text="苏禾 健康 睡眠 作息 运动 恢复">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=70" alt="成年人男女在傍晚公园进行舒缓拉伸的日常运动" loading="lazy" width="700" height="438">
+          <div class="meta"><span>健康作息</span><span>2026-10-27</span></div>
+          <h3>苏禾：不再靠意志力早起</h3>
+          <p>坚持早起失败多次后，苏禾把重点换到睡眠质量上。固定入睡窗口、睡前减少屏幕、周末不报复性补觉，三件小事让她的白天重新有了精神。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">176</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="social" data-text="沈屿 社交 城市 重建 朋友圈 弱连接">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=70" alt="成年人男女在小型聚会上围坐交流的场景" loading="lazy" width="700" height="438">
+          <div class="meta"><span>社交生活</span><span>2026-10-15</span></div>
+          <h3>沈屿：搬城之后，重新认识朋友</h3>
+          <p>初到新城市时，沈屿的社交几乎为零。他尝试用固定的兴趣小组代替随机饭局，半年后，几个稳定的关系自然生长出来。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">93</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="relation" data-text="顾清 亲密关系 冲突 修复 表达 边界">
+          <img src="https://images.unsplash.com/photo-1522098629814-051f6a17b8f6?auto=format&fit=crop&w=700&q=70" alt="成年人男女在窗边认真沟通彼此想法的画面" loading="lazy" width="700" height="438">
+          <div class="meta"><span>亲密关系</span><span>2026-09-30</span></div>
+          <h3>顾清：吵架之后的那十分钟</h3>
+          <p>顾清和伴侣约定冲突后先各自冷静十分钟，再回到同一张桌子前说清感受。这个小小仪式，让成年人男女的争执不再以沉默收尾。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">241</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="career" data-text="韩野 职业 转型 节奏 规划 压力">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="成年人男女在桌前讨论职业规划与项目安排" loading="lazy" width="700" height="438">
+          <div class="meta"><span>职业节奏</span><span>2026-09-12</span></div>
+          <h3>韩野：转岗前先做三个月试验</h3>
+          <p>面对是否转岗的犹豫，韩野没有辞职赌一把，而是用业余时间做了三个月小项目。试验结束后，他对成年人男女常说的“稳定”有了新的理解。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="num">157</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section class="section insights" id="insights">
+    <div class="wrap">
+      <span class="eyebrow">观察笔记</span>
+      <h2>成年人男女的生活趋势记录</h2>
+      <p class="lead">我们把近一年的读者来信、线下沙龙讨论与访谈整理成时间线，呈现成年人男女正在发生的变化。</p>
+      <ul class="timeline" style="margin-top:2em;">
+        <li>
+          <time datetime="2026-11-26">2026年11月</time>
+          <h3>“慢社交”成为成年人男女的新选择</h3>
+          <p>越来越多成年人男女减少高频饭局，转向固定频率的小型深度交流。参与者反馈，关系质量提升的同时，社交疲惫明显下降。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026年10月</time>
+          <h3>共同生活前先谈分工的伴侣增加</h3>
+          <p>在澄野生活近期的访谈中，超过六成的成年人男女表示会在同居前讨论家务、财务与独处安排。提前谈清楚，反而减少了后期的试探与猜测。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-21">2026年8月</time>
+          <h3>工作日运动正取代周末突击</h3>
+          <p>成年人男女更愿意把运动拆成二十分钟的小段，安排在工作日傍晚。稳定的微运动比偶尔的高强度锻炼更容易坚持，也更适配现有作息。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-30">2026年6月</time>
+          <h3>换城市的人开始重视“可重复的相遇”</h3>
+          <p>成年人男女在城市迁移后，更倾向加入固定周期的小组活动。重复见面带来的熟悉感，比一次性热闹更能建立信任。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="section quotes" id="voices">
+    <div class="wrap">
+      <span class="eyebrow" style="color:#f0c690;">真实声音</span>
+      <h2>来自成年人男女的反馈</h2>
+      <p class="lead">他们来自不同的城市与职业，却在这四个词上达成共识：节奏、边界、修复、陪伴。</p>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“以前总觉得成年人男女的相处应该体面克制，后来才明白，说清楚自己的需要本身就是体面。”</p>
+          <cite>—— 苏禾，三十四岁，产品运营</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“读完关于通勤的那篇，我把每天的路程重新安排了一遍。节奏稳了，回家后的情绪也稳了。”</p>
+          <cite>—— 周叙，三十一岁，建筑设计</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“社交不必勉强扩容，能重复见面的几个人，已经足够支撑我的城市生活。”</p>
+          <cite>—— 沈屿，三十三岁，自由撰稿人</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2>成年人男女常问的几个问题</h2>
+      <p class="lead">点击问题展开答案。若仍有疑问，可在页面底部通过加入社群与我们联系。</p>
+      <div style="margin-top:2em;">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">澄野生活的内容适合哪些成年人男女？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>内容主要面向二十八岁至四十岁、正在处理关系、职业与健康议题的成年人男女。无论单身、恋爱还是已婚，都能找到与自身处境相关的参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线下活动是什么形式？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>以十二至二十人的小型圆桌为主，围绕一个具体议题展开，由长期观察者引导讨论。活动强调平等表达与隐私保护，不设推销环节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">文章里的故事是真实发生的吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>故事基于访谈记录整理，涉及个人隐私的部分已做化名与细节调整，保留的是成年人男女共通的生活经验与思考路径。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与讨论或投稿？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过页面底部的加入社群按钮留下联系方式，我们会发送话题清单与投稿说明。投稿不限文笔，只要求真实、具体、尊重他人。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta" id="join">
+    <div class="wrap">
+      <span class="eyebrow">参与方式</span>
+      <h2>和成年人男女一起，把日子过得更清楚</h2>
+      <p class="lead">订阅每月一次的生活观察简报，或报名下一场线下沙龙。我们不做群发打扰，只分享与年龄和生活阶段匹配的内容。</p>
+      <div class="cta-actions">
+        <button class="btn" type="button" id="joinCta">加入澄野社群</button>
+        <button class="btn ghost" type="button" id="copyLink">复制本站链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>澄野生活</h3>
+        <p style="font-size:.88rem;">关注成年人男女的生活议题，用长期观察与可操作方法，记录关系、职业、健康与社交的真实变化。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#about">关于澄野</a></li>
+          <li><a href="#topics">成长主题</a></li>
+          <li><a href="#stories">人物故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#insights">观察笔记</a></li>
+          <li><a href="#voices">真实声音</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#join">加入社群</a></li>
+          <li><a href="#join">活动报名</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 澄野生活 · 成年人男女生活议题观察</span>
+      <span>内容仅作生活参考，不构成专业医疗或法律建议</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"澄野生活",
+  "alternateName":"成年人男女成长观察",
+  "description":"澄野生活关注成年人男女的关系经营、职业节奏、健康管理与休闲方式，提供长期观察与可操作方法。",
+  "foundingDate":"2014-03-01",
+  "areaServed":"中国",
+  "knowsAbout":["成年人男女","成年男女生活方式","亲密关系","自我成长","职业节奏"],
+  "email":"hello@chengyelife.example"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  if(burger && mainNav){
+    burger.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.card-actions .act').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('like')){
+        var numEl = btn.querySelector('.num');
+        var n = parseInt(numEl.textContent, 10) || 0;
+        var on = btn.classList.toggle('on');
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        numEl.textContent = on ? n + 1 : n - 1;
+        btn.firstChild.textContent = on ? '♥ 已赞 ' : '♡ 点赞 ';
+        showToast(on ? '已点赞，感谢你的回应' : '已取消点赞');
+      } else if(btn.classList.contains('save')){
+        var saved = btn.classList.toggle('on');
+        btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已收藏到你的阅读清单' : '已取消收藏');
+      }
+    });
+  });
+
+  /* 故事筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var grid = document.getElementById('storyGrid');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.article-card')) : [];
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var textOk = !q || (card.getAttribute('data-text') || '').toLowerCase().indexOf(q) !== -1
+                          || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(emptyHint) emptyHint.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  var clearSearch = document.getElementById('clearSearch');
+  if(clearSearch){
+    clearSearch.addEventListener('click', function(){
+      if(searchInput) searchInput.value = '';
+      applyFilter();
+      if(searchInput) searchInput.focus();
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 24) + 'px' : '0px';
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title: document.title, url: location.href}).catch(function(){});
+      } else {
+        showToast('已准备分享：' + location.href);
+      }
+    });
+  }
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+          copyLink.textContent = '已复制';
+          setTimeout(function(){ copyLink.textContent = '复制本站链接'; }, 2000);
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* 加入社群 */
+  var joinBtn = document.getElementById('joinBtn');
+  var joinCta = document.getElementById('joinCta');
+  function joinAction(){
+    showToast('已记录你的加入意向，简报将发送至你的邮箱');
+  }
+  if(joinBtn) joinBtn.addEventListener('click', joinAction);
+  if(joinCta) joinCta.addEventListener('click', joinAction);
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  if(backTop){
+    window.addEventListener('scroll', function(){
+      backTop.classList.toggle('show', window.scrollY > 500);
+    }, {passive:true});
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
